@@ -1,0 +1,12 @@
+name: ShopPlugin
+version: '${project.version}'
+main: org.redstone.shopPlugin.Main
+api-version: '1.21'
+prefix: KillerEvent
+load: STARTUP
+depend: [Vault]
+commands:
+  shop:
+    description: Open item shop
+    permission: shop.use
+    usage: /shop
